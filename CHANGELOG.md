@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Patch only the compatible development process-launcher lock entries and retain installed argument-parser/child-process regressions (#45).
+
+
+- Align the tokenless publication client, final main check and isolated npm configuration with the Schema release contract (#45).
 ## [0.1.20] - 2026-11-22
 
 - Refresh npm dependencies and require patched glob traversal in coverage tooling.
