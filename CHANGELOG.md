@@ -7,10 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.21] - 2026-12-01
+
 - Patch only the compatible development process-launcher lock entries and retain installed argument-parser/child-process regressions (#45).
 
 
 - Align the tokenless publication client, final main check and isolated npm configuration with the Schema release contract (#45).
+
 ## [0.1.20] - 2026-11-22
 
 - Refresh npm dependencies and require patched glob traversal in coverage tooling.
@@ -267,6 +270,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [0.1.17]: https://github.com/Plasius-LTD/gpu-camera/releases/tag/v0.1.17
 [0.1.18]: https://github.com/Plasius-LTD/gpu-camera/releases/tag/v0.1.18
 
-[Unreleased]: https://github.com/Plasius-LTD/gpu-camera/compare/v0.1.20...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/gpu-camera/compare/v0.1.21...HEAD
 [0.1.19]: https://github.com/Plasius-LTD/gpu-camera/releases/tag/v0.1.19
 [0.1.20]: https://github.com/Plasius-LTD/gpu-camera/releases/tag/v0.1.20
+[0.1.21]: https://github.com/Plasius-LTD/gpu-camera/releases/tag/v0.1.21
